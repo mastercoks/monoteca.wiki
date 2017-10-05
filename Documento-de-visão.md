@@ -1,58 +1,36 @@
-Universidade Estadual do sudoeste da Bahia-UESB
-Departamento de Ciências Exatas e Tecnológicas - DCET
-Curso: Ciência da Computação
-Docente: Maisa
-Discentes: 
-			
-José Pedro Cavalcante Maioli Menezes
-Matheus Alves de Oliveira
-Matheus Coqueiro Andrade
-Yuri Rodrigues Santos Silva 
+**Universidade Estadual do sudoeste da Bahia - UESB**<br>
+**Departamento de Ciências Exatas e Tecnológicas - DCET**<br>
+**Curso: Ciência da Computação**<br>
+**Docente: Maisa**<br>
+**Discentes:** <br>
+	
+* **[José Pedro Cavalcante Maioli Menezes](https://github.com/ma0li)**<br>
+* **[Matheus Alves de Oliveira](https://github.com/Matheusalvz)**<br>
+* **[Matheus Coqueiro Andrade](https://github.com/mastercoks)**<br>
+* **[Yuri Rodrigues Santos Silva](https://github.com/yurirssilva)**
 
-TESTE DE SOFTWARE: DOCUMENTO DE VISÃO
- 
+# TESTE DE SOFTWARE: DOCUMENTO DE VISÃO
 
- 
- 
- 
-  
- 
- 
- 
- 
-Vitória da Conquista-Ba
-2017
-
-Introdução
-A Monoteca trata-se de uma biblioteca virtual voltada para monografias de diversas áreas que podem ser acessadas por qualquer pessoa com fins estudantis. 
-Utilizando este sistema um universitário também poderá cadastrar suas monografias através de um prévio cadastro contendo suas informações como nome completo, cpf, endereço, área na qual é formado assim como a instituição em que se formou. A partir de então o cadastro de sua monografia é feito descrevendo informações a seu respeito que facilitem sua prévia visualização. 
+## Introdução
+A Monoteca trata-se de uma biblioteca virtual voltada para monografias de diversas áreas que podem ser acessadas por qualquer pessoa com fins estudantis. <br>
+Utilizando este sistema um universitário também poderá cadastrar suas monografias através de um prévio cadastro contendo suas informações como nome completo, cpf, endereço, área na qual é formado assim como a instituição em que se formou. A partir de então o cadastro de sua monografia é feito descrevendo informações a seu respeito que facilitem sua prévia visualização. <br>
 Tais cadastros são feitos de maneira rigorosa para garantir que outras pessoas estejam acessando um conteúdo seguro e confiável. Por este mesmo motivo o cadastro da monografia só pode ser feito pelo próprio autor.
-Definição do Problema
-Considerando o fato de que as bibliotecas convencionais exigem o deslocamento, o que resulta em determinadas limitações, uma biblioteca virtual tende a solucionar tais problemas uma vez que pode ser acessada de qualquer lugar. 
+
+## Definição do Problema
+Considerando o fato de que as bibliotecas convencionais exigem o deslocamento, o que resulta em determinadas limitações, uma biblioteca virtual tende a solucionar tais problemas uma vez que pode ser acessada de qualquer lugar. <br>
 Outro fato é que as monografias de qualidade que podem contribuir para diversos fins muitas vezes não podem ser ‘acessadas’ facilmente. Uma vez que esses arquivos se encontram no sistema, qualquer um pode acessar, contribuindo ainda mais para disseminação do conhecimento e aprendizagem.
 
-Stakeholders
-Na engenharia de requisitos, os stakeholders são definidos como pessoas ou organizações que serão afetadas pelo sistema e que direta ou indiretamente tem influência sobre os requisitos.
+## Stakeholders
+Na engenharia de requisitos, os stakeholders são definidos como pessoas ou organizações que serão afetadas pelo sistema e que direta ou indiretamente tem influência sobre os requisitos.<br>
 Basicamente, os stakeholders do projeto Monoteca podem ser divididos em dois grupos: os desenvolvedores, responsáveis pelo projeto e desenvolvimento de artefatos do sistema e os usuários finais, que utilizarão o sistema já desenvolvido.
-Desenvolvedores: Gerente do Projeto, Programador, Analista de Sistemas. 
-Usuários Finais: Todos aqueles que farão download e upload de arquivo;
+* Desenvolvedores: Gerente do Projeto, Programador, Analista de Sistemas.
+* Usuários Finais: Todos aqueles que farão download e upload de arquivo.
 
-
-Nome	
-Descrição
-Responsabilidades
-Gerente de projeto
-É o responsável pela garantir a qualidade do produto ou serviço de software.
-Acompanhar o projeto, provendo as informações necessárias para o desenvolvimento da aplicação.
-
-Programador
-Especialista no desenvolvimento da aplicação.
-Desenvolver o software de acordo os requisitos
-
-
-Testador de Software
-É responsável por todas as atividades dentro do processo de desenvolvimento que garantem a qualidade e eficiência do sistema
-Efetuar testes com o objetivo de encontrar todas as falhas existentes no software.
+| Nome 	| Descrição 	| Responsabilidades 	|
+|----------------------	|-------------------------------------------------------------------------------------------------------------------------------	|------------------------------------------------------------------------------------------------	|
+| Gerente de projeto 	| É o responsável pela garantir a qualidade do produto ou serviço de software. 	| Acompanhar o projeto, provendo as informações necessárias para o desenvolvimento da aplicação. 	|
+| Programador 	| Especialista no desenvolvimento da aplicação. 	| Desenvolver o software de acordo os requisitos. 	|
+| Testador de Software 	| É responsável por todas as atividades dentro do processo de desenvolvimento que garantem a qualidade e eficiência do sistema. 	| Efetuar testes com o objetivo de encontrar todas as falhas existentes no software. 	|
 
 Definição dos Requisitos
 REQUISITOS FUNCIONAIS (CASOS DE USO)
