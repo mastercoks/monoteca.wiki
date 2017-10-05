@@ -1,1 +1,0 @@
-Bem vindo ao Wiki da Monoteca
