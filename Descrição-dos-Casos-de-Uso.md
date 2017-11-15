@@ -61,10 +61,12 @@ Para fazer o login é necessário colocar seu nome de usuário, escolhido na hor
 
 **Saídas e pós-condição:** Abrirá uma nova tela de navegação no modo autor para o usuário com opção de cadastrar, gerenciar ou pesquisar monografias.
 
-**Fluxo Alternativo:** 1. No passo 4 do Fluxo Principal, caso haja algum erro na autenticação relacionado aos dados informados o sistema informa o erro ao ator.
+**Fluxo Alternativo:** 
+1. No passo 4 do Fluxo Principal, caso haja algum erro na autenticação relacionado aos dados informados o sistema informa o erro ao ator.
 2. O fluxo retorna ao passo 2 do fluxo principal.
 
-**Fluxo Alternativo 2:** 1. No passo 1 do Fluxo Alternativo 1, caso aconteça o erro de autenticação após um número configurável de tentativas o sistema bloqueia o ator. 
+**Fluxo Alternativo 2:** 
+1. No passo 1 do Fluxo Alternativo 1, caso aconteça o erro de autenticação após um número configurável de tentativas o sistema bloqueia o ator. 
 2. O sistema registra em histórico (log) o bloqueio do ator. 
 3. O sistema informa o bloqueio ao ator.
 
@@ -81,7 +83,8 @@ Este caso de uso permite o usuário se cadastrar. Para isso é necessário coloc
 
 **Entradas e pré-condições:** Escolher opção cadastrar-se.
 
-**Fluxo Principal:** 1. O ator decide cadastrar-se no sistema. 
+**Fluxo Principal:** 
+1. O ator decide cadastrar-se no sistema. 
 2. O sistema solicita as informações obrigatórias para o cadastro (nome, email, CPF, instituição de ensino, curso e senha de no mínimo 8 caracteres)
 3. O ator informa os dados pessoais e submete o formulário de cadastro.
 4. O sistema valida os dados de cadastro.
@@ -106,7 +109,8 @@ Este caso de uso permite o usuário ou o visitante efetuar uma busca de monograf
 
 **Entradas e pré-condições:** Escolher opção ‘Pesquisar monografias’.
 
-**Fluxo Principal:** 1. Usuário ou visitante decide pesquisar uma monografia;
+**Fluxo Principal:**
+1. Usuário ou visitante decide pesquisar uma monografia;
 2. Atores são apresentados a um formulário de pesquisa por nome, autor ou palavras-chave;
 3. Sistema retorna resultados de busca, se existentes. No topo da página, o campo de busca é mantido para uma nova pesquisa. No final dos resultados, há botões de navegação para página anterior, posterior, voltar à tela inicial do sistema.
 
