@@ -1,7 +1,7 @@
 **Universidade Estadual do sudoeste da Bahia - UESB**<br>
 **Departamento de Ciências Exatas e Tecnológicas - DCET**<br>
 **Curso: Ciência da Computação**<br>
-**Docente: Maisa**<br>
+**Docente: Maísa Soares dos Santos Lopes**<br>
 **Discentes:** <br>
 	
 * **[José Pedro Cavalcante Maioli Menezes](https://github.com/ma0li)**<br>
